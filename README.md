@@ -199,6 +199,7 @@ docker run --rm --privileged lscr.io/linuxserver/qemu-static --reset
 
 ## Versions
 
+* **06.12.26:** - Rebase to Alpine 3.25.
 * **24.08.26:** - Add stable branch.
 * **14.07.26:** - Rebase to Alpine 3.24.
 * **14.03.26:** - Remove Readarr, it's time.
